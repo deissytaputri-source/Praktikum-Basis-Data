@@ -1,0 +1,128 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="331F6E2F-7295-C719-282C-0543B2CC2725" name="Data_Transaksi">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:28:01 UTC</createdTime>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<engineerTo>
+<item key="E952B8BD-5B67-0604-2E5E-687C24A4B9E3" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="ID_Transaksi" id="71A0EDC8-079F-D150-51CC-9A1A41655FB2">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:30:56 UTC</createdTime>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<engineerTo>
+<item key="E952B8BD-5B67-0604-2E5E-687C24A4B9E3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>11 CHAR</dataTypeSize>
+<ownDataTypeParameters>11 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Tanggal_Transaksi" id="0D94A301-2BEA-D834-D95A-6447B0F37F47">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:31:33 UTC</createdTime>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<engineerTo>
+<item key="E952B8BD-5B67-0604-2E5E-687C24A4B9E3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Jenis_Transaksi" id="670C7C81-4E69-44D3-EDAD-B91ED07B8430">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:32:17 UTC</createdTime>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<engineerTo>
+<item key="E952B8BD-5B67-0604-2E5E-687C24A4B9E3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Jumlah_Transaksi" id="6AE073D9-F87E-1F1F-C7E0-40D5E047A831">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:32:56 UTC</createdTime>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<engineerTo>
+<item key="E952B8BD-5B67-0604-2E5E-687C24A4B9E3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT026</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,15,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Status_Akun" id="C6EF05DA-D060-B9C3-1240-37571BD551F6">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:33:31 UTC</createdTime>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<engineerTo>
+<item key="E952B8BD-5B67-0604-2E5E-687C24A4B9E3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ID_Nasabah" id="4F720DBE-26E5-19C9-A2AC-9A1DF8C9B4DC">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:38:44 UTC</createdTime>
+<generatorID>F2A61BB7-B1EE-DBC1-499B-49D1C37A6A05</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<engineerTo>
+<item key="E952B8BD-5B67-0604-2E5E-687C24A4B9E3" value="true"/>
+</engineerTo>
+<referedAttribute>05C93650-FF66-E0D3-1A96-89D7DD3208B6</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Id_Accpunt" id="3D4998DD-66B6-3EB7-0BAA-EDB094EF7BDF">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:01 UTC</createdTime>
+<generatorID>B9BA1FF2-C636-AD68-74AE-02A7D6506531</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<engineerTo>
+<item key="E952B8BD-5B67-0604-2E5E-687C24A4B9E3" value="true"/>
+</engineerTo>
+<referedAttribute>C82E622C-C59A-DDE7-CA09-10CD8A1B50CB</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>22 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="B5640652-A31D-3840-B90B-110E2171DADB" name="Data_Transaksi PK">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:31:27 UTC</createdTime>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<engineerTo>
+<item key="E952B8BD-5B67-0604-2E5E-687C24A4B9E3" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>71A0EDC8-079F-D150-51CC-9A1A41655FB2</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

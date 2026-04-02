@@ -1,0 +1,114 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="91E5DCDB-B0E1-6F27-4467-5FBFE8432C8F" name="Account_Deposit">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:12:40 UTC</createdTime>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<engineerTo>
+<item key="E952B8BD-5B67-0604-2E5E-687C24A4B9E3" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Id_Accpunt" id="C82E622C-C59A-DDE7-CA09-10CD8A1B50CB">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:13:00 UTC</createdTime>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<engineerTo>
+<item key="E952B8BD-5B67-0604-2E5E-687C24A4B9E3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>22 CHAR</dataTypeSize>
+<ownDataTypeParameters>22 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="No_Rekening" id="7F68B9A6-DA06-FF8E-F036-73061201D32B">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:15:16 UTC</createdTime>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<engineerTo>
+<item key="E952B8BD-5B67-0604-2E5E-687C24A4B9E3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25 CHAR</dataTypeSize>
+<ownDataTypeParameters>25 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Jenis_Account" id="41CE0E9C-B480-8E4A-D078-B732E59E61CC">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:15:55 UTC</createdTime>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<engineerTo>
+<item key="E952B8BD-5B67-0604-2E5E-687C24A4B9E3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Jumlah_Deposit" id="41FB173E-B152-803C-5CEF-F75BB93BCE5D">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:18:48 UTC</createdTime>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<engineerTo>
+<item key="E952B8BD-5B67-0604-2E5E-687C24A4B9E3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT026</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,15,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ID_Cabang" id="97D2E4B6-D74D-320E-ED02-07D75FD33751">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:22:19 UTC</createdTime>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<engineerTo>
+<item key="E952B8BD-5B67-0604-2E5E-687C24A4B9E3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>11 CHAR</dataTypeSize>
+<ownDataTypeParameters>11 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ID_Cabang1" id="7AB84607-6F42-202C-BE64-699D5AF94C77">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:15 UTC</createdTime>
+<generatorID>6253F4EA-F131-C405-BC81-388ABCD83FB0</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<engineerTo>
+<item key="E952B8BD-5B67-0604-2E5E-687C24A4B9E3" value="true"/>
+</engineerTo>
+<referedAttribute>3713B697-3A05-7D0C-9CD6-CF5FF8DECE52</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>11 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="D7F1398D-4913-A2B7-C596-EF918D1C0779" name="Account_Deposit PK">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:13:28 UTC</createdTime>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<engineerTo>
+<item key="E952B8BD-5B67-0604-2E5E-687C24A4B9E3" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>C82E622C-C59A-DDE7-CA09-10CD8A1B50CB</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,86 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="3905C579-02E5-604C-2CC3-52435704B6F4" name="Cabang_Bank">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<generatorID>F4E9727F-0898-6800-3FAB-E5B52FE8C5E2</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_Cabang" id="AAAD4A1C-6F4B-540A-8EC5-542C7EB79C71">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<generatorID>3713B697-3A05-7D0C-9CD6-CF5FF8DECE52</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>11 CHAR</dataTypeSize>
+<ownDataTypeParameters>11 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Nama_Cabang" id="FDF20E14-277D-91A0-8A44-B69F707EC834">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<generatorID>AEC8A7F4-6E18-C12D-EA92-2F101F8176F5</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Alamat_Cabang" id="DA78590F-E935-8A3C-B6E5-26CF3B79C38E">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<generatorID>AC211A1B-8AAB-893E-DA50-B64A4CB1F78C</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>200 CHAR</dataTypeSize>
+<ownDataTypeParameters>200 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Kota" id="3702B057-0089-F0E9-7780-B5BE1228D77A">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<generatorID>0612356D-16E9-9302-854C-A4B52ACB5C50</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="No_HP" id="19E76EB8-5445-2DDA-CCCE-C8DBB9D0774B">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<generatorID>63C2451E-4B7D-D43D-B22B-CFF7898CDF4F</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="070BCF85-7CB1-B55D-B4AB-1A8E57A15DDB" name="Cabang_Bank_PK">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<generatorID>6CCEEE56-E10C-66F4-47F0-F3E85E291477</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="AAAD4A1C-6F4B-540A-8EC5-542C7EB79C71"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

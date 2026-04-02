@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="C29DC465-4CD5-75ED-0207-822C4D3A7FF3" containerWithKeyObject="D73DABC4-E02B-0E1E-A03C-A89C58A6B767" localFKIndex="3B2B53A0-37B4-2CE5-AE0D-4D739AF725A1" name="Data_Transaksi_Entitas_Nasabah_FK">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<generatorID>F2A61BB7-B1EE-DBC1-499B-49D1C37A6A05</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<referredTableLongName>Entitas_Nasabah</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>E38C53CD-1C00-0287-FBB0-20326C5FCA1D</referredTableID>
+<keyObject>2A9B4AEA-E024-21E9-6BE8-EA146236825A</keyObject>
+<referredKeyID>2A9B4AEA-E024-21E9-6BE8-EA146236825A</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>ID_Nasabah</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

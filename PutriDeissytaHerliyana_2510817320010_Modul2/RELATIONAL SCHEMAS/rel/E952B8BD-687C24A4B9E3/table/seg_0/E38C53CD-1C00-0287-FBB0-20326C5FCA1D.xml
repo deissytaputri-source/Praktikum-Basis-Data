@@ -1,0 +1,85 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="E38C53CD-1C00-0287-FBB0-20326C5FCA1D" name="Entitas_Nasabah">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<generatorID>174929B7-2A50-B0DB-F598-7C7E4CC278E3</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_Nasabah" id="1011AE6F-BEF7-EE7E-77B1-EDF7BB5FCBD9">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<generatorID>05C93650-FF66-E0D3-1A96-89D7DD3208B6</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Nama_Nasabah" id="4DA977AA-496C-40D1-5B12-11460BDD86BA">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<generatorID>5B9AAB45-AA9C-BA03-C645-01913548AB51</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Alamat" id="4993501A-8FD3-26F7-A80A-AFB08D4C17EF">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<generatorID>D6F01F8C-1A09-1F20-1D89-D04261BD7E1F</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>200 CHAR</dataTypeSize>
+<ownDataTypeParameters>200 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="No_HP" id="E1632A28-3176-1842-4A96-E665E2268B4F">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<generatorID>384B7792-92D3-3DEC-6831-75D658C06605</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>15 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Tgl_Lahir" id="4E59E621-9C40-3D04-B31A-92D69E529F2A">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<generatorID>9FC12E63-2A7B-27D7-A078-061F0B222FAC</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="2A9B4AEA-E024-21E9-6BE8-EA146236825A" name="Entitas_Nasabah_PK">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<generatorID>7E74C3B6-6331-8FF0-E687-CE4629BADEAB</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1011AE6F-BEF7-EE7E-77B1-EDF7BB5FCBD9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

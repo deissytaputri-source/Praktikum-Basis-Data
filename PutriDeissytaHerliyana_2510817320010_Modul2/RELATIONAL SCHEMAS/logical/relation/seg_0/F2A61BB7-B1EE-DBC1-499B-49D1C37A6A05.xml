@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Nasabah Memiliki" directorySegmentName="seg_0" id="F2A61BB7-B1EE-DBC1-499B-49D1C37A6A05">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:38:44 UTC</createdTime>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<engineerTo>
+<item key="E952B8BD-5B67-0604-2E5E-687C24A4B9E3" value="true"/>
+</engineerTo>
+<sourcePk>7E74C3B6-6331-8FF0-E687-CE4629BADEAB</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>174929B7-2A50-B0DB-F598-7C7E4CC278E3</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>331F6E2F-7295-C719-282C-0543B2CC2725</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

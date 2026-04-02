@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="B04E3C49-79D4-6C54-8DBC-18987C0613BE" containerWithKeyObject="1BB0ECD8-BB3D-DE43-E5C6-4B51644F6C6E" localFKIndex="6F4615B2-0A8E-9766-C3FF-E6A117B57708" name="Relation_2_Account_Deposit_FK">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<generatorID>92C6C565-5520-1D09-64B7-49330DCD6CED</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<referredTableLongName>Account_Deposit</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>88737D87-CFE0-7C08-51FC-E5F8B1D155D5</referredTableID>
+<keyObject>400360F0-EFB2-0FE9-93D9-8EB00EF777EA</keyObject>
+<referredKeyID>400360F0-EFB2-0FE9-93D9-8EB00EF777EA</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>Id_Accpunt</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

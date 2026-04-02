@@ -1,0 +1,114 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="88737D87-CFE0-7C08-51FC-E5F8B1D155D5" name="Account_Deposit">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<generatorID>91E5DCDB-B0E1-6F27-4467-5FBFE8432C8F</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Id_Accpunt" id="7D11AE18-9371-0D36-42D0-86CC8ADC2853">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<generatorID>C82E622C-C59A-DDE7-CA09-10CD8A1B50CB</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>22 CHAR</dataTypeSize>
+<ownDataTypeParameters>22 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="No_Rekening" id="DB6BE390-D2D4-2D88-B94F-72A3E8948F64">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<generatorID>7F68B9A6-DA06-FF8E-F036-73061201D32B</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25 CHAR</dataTypeSize>
+<ownDataTypeParameters>25 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Jenis_Account" id="525E12B8-6449-BE07-BC18-7DD36CE61444">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<generatorID>41CE0E9C-B480-8E4A-D078-B732E59E61CC</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Jumlah_Deposit" id="B79E2331-C921-A034-9FB3-CFB02A717764">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<generatorID>41FB173E-B152-803C-5CEF-F75BB93BCE5D</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT026</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,15,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ID_Cabang" id="D141676C-1F6C-E164-7125-CCDB05795856">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<generatorID>97D2E4B6-D74D-320E-ED02-07D75FD33751</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>11 CHAR</dataTypeSize>
+<ownDataTypeParameters>11 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Cabang_Bank_ID_Cabang" id="7345A89A-C3EA-9126-2A8A-BA542277E957">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<generatorID>7AB84607-6F42-202C-BE64-699D5AF94C77</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>11 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="65E09580-585D-090E-609E-4F93D9404417" referredColumn="AAAD4A1C-6F4B-540A-8EC5-542C7EB79C71"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="400360F0-EFB2-0FE9-93D9-8EB00EF777EA" name="Account_Deposit_PK">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<generatorID>D7F1398D-4913-A2B7-C596-EF918D1C0779</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7D11AE18-9371-0D36-42D0-86CC8ADC2853"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9AC31F7F-4760-0340-6EC8-32DFB2BF4063" name="Account_Deposit_Cabang_Bank_FK">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<generatorID>6253F4EA-F131-C405-BC81-388ABCD83FB0</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7345A89A-C3EA-9126-2A8A-BA542277E957"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

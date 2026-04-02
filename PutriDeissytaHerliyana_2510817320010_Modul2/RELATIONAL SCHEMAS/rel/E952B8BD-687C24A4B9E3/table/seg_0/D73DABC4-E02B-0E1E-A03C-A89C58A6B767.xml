@@ -1,0 +1,140 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="D73DABC4-E02B-0E1E-A03C-A89C58A6B767" name="Data_Transaksi">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<generatorID>331F6E2F-7295-C719-282C-0543B2CC2725</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_Transaksi" id="DB7C77FB-E653-A904-1836-7356ECD94201">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<generatorID>71A0EDC8-079F-D150-51CC-9A1A41655FB2</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>11 CHAR</dataTypeSize>
+<ownDataTypeParameters>11 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Tanggal_Transaksi" id="848AE53B-D2DA-893F-EB04-5587865FC109">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<generatorID>0D94A301-2BEA-D834-D95A-6447B0F37F47</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Jenis_Transaksi" id="4753C683-200B-8310-9748-552C5BFA3933">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<generatorID>670C7C81-4E69-44D3-EDAD-B91ED07B8430</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30 CHAR</dataTypeSize>
+<ownDataTypeParameters>30 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Jumlah_Transaksi" id="C4992520-307F-637B-1F3D-877EECB5D93F">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<generatorID>6AE073D9-F87E-1F1F-C7E0-40D5E047A831</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT026</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,15,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Status_Akun" id="2BA523BE-322D-E36A-04DC-E079FB2B2C83">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<generatorID>C6EF05DA-D060-B9C3-1240-37571BD551F6</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Entitas_Nasabah_ID_Nasabah" id="6CB3E8F8-2C1C-5058-CEB3-73B131F78E04">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<generatorID>4F720DBE-26E5-19C9-A2AC-9A1DF8C9B4DC</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="C29DC465-4CD5-75ED-0207-822C4D3A7FF3" referredColumn="1011AE6F-BEF7-EE7E-77B1-EDF7BB5FCBD9"/>
+</associations>
+</Column>
+<Column name="Account_Deposit_Id_Accpunt" id="63BB2E4E-E4F1-0712-1F33-8440AE0F3DDD">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<generatorID>3D4998DD-66B6-3EB7-0BAA-EDB094EF7BDF</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>22 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="1A8F4C4E-A588-C653-FB1F-A609D29C4CBC" referredColumn="7D11AE18-9371-0D36-42D0-86CC8ADC2853"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="8B101454-DBE9-8445-AAD6-44749D393393" name="Data_Transaksi_PK">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<generatorID>B5640652-A31D-3840-B90B-110E2171DADB</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DB7C77FB-E653-A904-1836-7356ECD94201"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="3B2B53A0-37B4-2CE5-AE0D-4D739AF725A1" name="Data_Transaksi_Entitas_Nasabah_FK">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<generatorID>F2A61BB7-B1EE-DBC1-499B-49D1C37A6A05</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6CB3E8F8-2C1C-5058-CEB3-73B131F78E04"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="4215A163-CF69-8037-BD46-4862E6E23000" name="Data_Transaksi_Account_Deposit_FK">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<generatorID>B9BA1FF2-C636-AD68-74AE-02A7D6506531</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="63BB2E4E-E4F1-0712-1F33-8440AE0F3DDD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

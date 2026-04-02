@@ -1,0 +1,78 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="1BB0ECD8-BB3D-DE43-E5C6-4B51644F6C6E" name="Account_Nasabah">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<ordsAlias>relation_2</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Entitas_Nasabah_ID_Nasabah" id="CA271657-6DBA-32F7-AA80-D9F5315001C5">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="DFEBDC33-1147-72F6-DCEE-D3402A5ED45C" referredColumn="1011AE6F-BEF7-EE7E-77B1-EDF7BB5FCBD9"/>
+</associations>
+</Column>
+<Column name="Account_Deposit_Id_Accpunt" id="96832609-1E22-F34F-58A3-FC60E5A26F0E">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>22 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="B04E3C49-79D4-6C54-8DBC-18987C0613BE" referredColumn="7D11AE18-9371-0D36-42D0-86CC8ADC2853"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="7F896240-7298-CB40-48B1-1623A13F2A9B" name="Relation_2_PK">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CA271657-6DBA-32F7-AA80-D9F5315001C5"/>
+<colUsage columnID="96832609-1E22-F34F-58A3-FC60E5A26F0E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="8538C0AC-BB9D-498F-B167-41C9E434AF22" name="Relation_2_Entitas_Nasabah_FK">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<generatorID>92C6C565-5520-1D09-64B7-49330DCD6CED</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CA271657-6DBA-32F7-AA80-D9F5315001C5"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="6F4615B2-0A8E-9766-C3FF-E6A117B57708" name="Relation_2_Account_Deposit_FK">
+<createdBy>USER</createdBy>
+<createdTime>2026-04-02 03:40:29 UTC</createdTime>
+<generatorID>92C6C565-5520-1D09-64B7-49330DCD6CED</generatorID>
+<ownerDesignName>RELATIONAL SCHEMAS</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="96832609-1E22-F34F-58A3-FC60E5A26F0E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
